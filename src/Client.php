@@ -26,7 +26,7 @@ use CalcBloc\Internal\Json;
  */
 final class Client
 {
-    public const VERSION = '0.2.0';
+    public const VERSION = '0.3.0';
     public const DEFAULT_BASE_URL = 'https://calcbloc.com';
     /** Environment variable read for the API key when the constructor gets none. */
     public const API_KEY_ENV = 'CALCBLOC_API_KEY';

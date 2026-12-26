@@ -4,6 +4,15 @@ All notable changes to `calcbloc/calcbloc` are documented here. The format follo
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 Changes to the tax figures themselves are listed in the [CalcBloc data changelog](https://calcbloc.com/data/changelog?utm_source=calcbloc-php&utm_medium=docs&utm_campaign=itmarkerz-oss).
 
+## [0.3.0] - Unreleased
+
+Tax year 2027 next to 2026, for CalcBloc API 1.13.
+
+- Bundled tables: 544 (217 countries), synced from calcbloc-data 2026-12-26. 122 countries now have a separate 2027 table next to 2026; Asking for year 2027 loads it, and "latest" stays the country's current year.
+- Most 2027 tables hold only the figures officially published so far: `notice` in the table says what is still missing.
+- Calculations can be asked for any year in `calculation_years` of the countries endpoint (API 1.11), for example 2026 or 2027 for Poland. Without a year the API uses the calculator's latest started year. No code change was needed.
+- Take-home pay and employer cost through the API now cover 95 and 94 countries.
+
 ## [0.2.0] - Unreleased
 
 ### Added
